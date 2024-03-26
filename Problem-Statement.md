@@ -9,6 +9,7 @@ Planned features:
 
 - Display the cube in a "3D" sense and allow the user to switch orientation. If you are familiar to 3D modeling software, you may recognize this button to switch orientation: 
  <img width="82" alt="Orientation" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/f0456d7b-68ff-42ac-b47e-a0cb481e381a">
+
 # End User Profile
 
 # Value Proposition
