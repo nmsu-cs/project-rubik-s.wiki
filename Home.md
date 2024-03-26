@@ -8,7 +8,7 @@
 
 [Sprints Page](https://github.com/nmsu-cs/project-rubik-s/wiki/Sprints-Page)
 
-
+[Non Functional Requirements](https://github.com/nmsu-cs/project-rubik-s/wiki/Nonfunctional-Requirements)
 
 
 ## Description
