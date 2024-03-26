@@ -1,5 +1,7 @@
 # Team Rubiks
+
 [Problem Statement](https://github.com/nmsu-cs/project-rubik-s/wiki/Problem-Statement)
+
 [User Stories](https://github.com/nmsu-cs/project-rubik-s/wiki/User-Stories)
 
 
