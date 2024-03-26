@@ -1,4 +1,8 @@
 **USER STORY 1**
+
+$${\color{red}Red}$$
+
+
 '#FF0000' As an '#000000' average user
 I want an emulator to solve the Rubik’s cube. So that I don’t have to learn the process myself.
 Acceptance test:
