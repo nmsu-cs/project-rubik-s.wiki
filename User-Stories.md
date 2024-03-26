@@ -14,6 +14,8 @@ Given that the Rubik’s cube emulator will update the diagram and tell you each
 Estimate:
 1 Point. The algorithm that solves the cube "learner" method is already coded.
 
+
+
 **USER STORY 2**
 
 As an average Rubik’s Cube enthusiast 
@@ -28,6 +30,8 @@ Given that the Rubik’s cube emulator teaches the user the “casual” way of 
 
 
 Estimate: 2 Points.
+
+
 
 **USER STORY 3** 
 
@@ -46,6 +50,7 @@ Estimate:
 3 Points. The algorithm to solve the cube this way needs to be coded.
 
 
+
 **USER STORY 4**
 
 As a developer
@@ -61,6 +66,7 @@ Given that the Rubik’s cube emulator has been (or will be) tested with common 
 
 Estimate:
 2 Points. I’m not sure how long updates will take to implement
+
 
 
 **User Story 5**
