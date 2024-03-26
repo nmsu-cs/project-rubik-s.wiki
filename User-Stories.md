@@ -1,15 +1,20 @@
 **USER STORY 1**
+As an average user
 
-$${\color{red}Red}$$
+I want an emulator to solve the Rubik’s cube. 
+
+So that I don’t have to learn the process myself.
 
 
-'#FF0000' As an '#000000' average user
-I want an emulator to solve the Rubik’s cube. So that I don’t have to learn the process myself.
 Acceptance test:
 Given that the Rubik’s cube emulator will update the diagram and tell you each step when it’s being done, then the cube will end up solved.
+
 Estimate:
-1 Point. I have a code algorithm that already does this, I just need to apply it to the python GUI.
-USER STORY 2 I want an emulator to show me the simplest algorithms to solve a Rubik’s cube.
+1 Point. The algorithm that solves the cube "learner" method is already coded.
+
+**USER STORY 2**
+
+I want an emulator to show me the simplest algorithms to solve a Rubik’s cube.
 As an average Rubik’s Cube enthusiast So that I can do it on my own.
 Acceptance test:
 Given that the Rubik’s cube emulator teaches the user the “casual” way of solving the Rubik’s cube whenever it’s being used, then the user practices the steps to solve the Rubik’s cube.
