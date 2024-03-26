@@ -24,4 +24,4 @@ Additional features, non-necessary. Verification tests.
 ### Sprint 5 
 **2 Points**
 
-Customer feedback and final design
+Customer feedback and final design.
