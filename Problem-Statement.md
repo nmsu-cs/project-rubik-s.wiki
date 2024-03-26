@@ -15,19 +15,19 @@ The software will be targeted towards multiple users sharing the same overall go
 
 However, recognizing that the goals between several users may differ slightly, the program will adjust to providing different solutions to different end users. Each described below.
 
-** End User 1 - The Average User **
+**End User 1 - The Average User**
 
 The program will have multiple algorithms for providing the next step to solving the Rubik's cube. The average person to utilize this app will be someone who simply aims to solve a Rubik's cube and will therefor choose the faster algorithm.
 
-** End User 2 - The Learning User **
+**End User 2 - The Learning User**
 
 The first algorithm will be the known simple, recognizable, and memorizable, method of solving the Rubik's cube. this is mostly for users who want to easily memorize how to solve the cube.
 
-** End User 3 - The Competitive User **
+**End User 3 - The Competitive User**
 
 The second algorithm will be the faster way of solving the cube. This algorithm will be mostly for users who want to learn the fast way of solving the Rubik's cube to compete for a faster solve time.
 
-** End User 4 - Emulator **
+**End User 4 - Emulator**
 
 The program has buttons that will emulate the movements on a 2x2x2 cube. This feature may be utilized for experimenting or simply playing with a digital version of a Rubik's cube.
 
