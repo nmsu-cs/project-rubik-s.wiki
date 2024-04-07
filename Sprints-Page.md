@@ -10,11 +10,17 @@ Get the main features of the 'emulator' portion of the app working, along with t
 
 Implement the 'solver' portion of the app.
 
+Update the GUI to look more appealing and usable.
+
 ### Sprint 3
 
 **3 Points**
 
-Add the ease of use features and optimize. Bug Testing.
+Add the ease of use features.
+
+Optimize Solver for speed. 
+
+Bug Testing.
 
 ### Sprint 4 
 **3 Points**
