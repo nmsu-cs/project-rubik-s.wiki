@@ -33,5 +33,8 @@ The program has buttons that will emulate the movements on a 2x2x2 cube. This fe
 
 # Value Proposition
 
+The value this project brings to the user is the ability to solve a Rubik's cube in the fastest way possible. The traditional methods used to solve Rubik's cubes use identifiable patterns and use memorizable algorithms to alter the cube. Usually these take dozens of movements. In reality, every 2x2x2 Rubik's cube can be solved in 14 movements.
+
 # Product Core
 
+The core of the product is its ability to identify the shortest possible path to solve the input cube while using a friendly emulator. 
