@@ -1,10 +1,10 @@
-### Sprint 1
+### Sprint 1 March 24, 2024
 
 **5 Points**
 
 Get the main features of the 'emulator' portion of the app working, along with the GUI, disregard visual appeal.
 
-### Sprint 2
+### Sprint 2 April 4, 2024
 
 **5 Points**
 
@@ -12,7 +12,7 @@ Implement the 'solver' portion of the app.
 
 Update the GUI to look more appealing and usable.
 
-### Sprint 3
+### Sprint 3 April 11, 2024
 
 **3 Points**
 
@@ -22,12 +22,12 @@ Optimize Solver for speed.
 
 Bug Testing.
 
-### Sprint 4 
+### Sprint 4 April 18, 2024
 **3 Points**
 
 Additional features, non-necessary. Verification tests.
 
-### Sprint 5 
+### Sprint 5 April 25, 2024
 **2 Points**
 
 Customer feedback and final design.
