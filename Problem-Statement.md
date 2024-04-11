@@ -1,4 +1,4 @@
-# Purpose
+# Project Overview
 The primary goal is to create a software that will solve a 2x2x2 Rubik's cube for the user.
 
 Planned features:
