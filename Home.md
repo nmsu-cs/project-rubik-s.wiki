@@ -10,6 +10,12 @@ Some of the features of this project include:
 
 <img width="741" alt="image" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/664b13f1-cdf8-4e61-85f4-ade96fa73e30">
 
+The method being used to solve the Rubik's cube is a Breadth-First Game tree with 6 legs per node.
+
+<img width="549" alt="SearchTree" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/780ae349-0509-41d1-bfe2-3d5c56269608">
+
+
+
 ## Team Members
 Alex Miller
 
