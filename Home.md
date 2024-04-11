@@ -8,6 +8,8 @@ Some of the features of this project include:
 * Importing previously saved cube configurations
 * Exporting current cube configurations
 
+<img width="741" alt="image" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/664b13f1-cdf8-4e61-85f4-ade96fa73e30">
+
 ## Team Members
 Alex Miller
 
