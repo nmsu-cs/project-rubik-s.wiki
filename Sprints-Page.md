@@ -5,8 +5,8 @@
 **Goals**
 
 * Get the main features of the 'emulator' portion of the app working.
-** The movement commands.
-** The GUI displaying a net of the cube.
+* Create the movement commands and have them update the cube.
+* Create the GUI displaying a net of the cube and create the buttons.
 
 ## Sprint 2 April 4, 2024
 
