@@ -2,9 +2,11 @@
 
 **5 Points**
 
-### Goals: 
+**Goals**
 
-Get the main features of the 'emulator' portion of the app working, along with the GUI, disregard visual appeal.
+* Get the main features of the 'emulator' portion of the app working.
+** The movement commands.
+** The GUI displaying a net of the cube.
 
 ## Sprint 2 April 4, 2024
 
