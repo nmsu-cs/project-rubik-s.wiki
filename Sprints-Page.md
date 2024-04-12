@@ -2,7 +2,7 @@
 
 **5 Points**
 
-#Goals: 
+# Goals: 
 
 Get the main features of the 'emulator' portion of the app working, along with the GUI, disregard visual appeal.
 
