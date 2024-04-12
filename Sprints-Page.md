@@ -1,7 +1,6 @@
 ## Sprint 1 March 24, 2024
 
 **5 Points**
-
 **Goals**
 
 * Get the main features of the 'emulator' portion of the app working.
@@ -11,6 +10,7 @@
 ## Sprint 2 April 4, 2024
 
 **5 Points**
+**Goals**
 
 Implement the 'solver' portion of the app.
 
