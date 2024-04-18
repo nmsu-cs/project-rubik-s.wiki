@@ -31,6 +31,10 @@ Bug Testing.
 
 Additional features, non-necessary. Verification tests.
 
+Added feature to input the colors on the cube manually.
+
+Created Solver.java to optimize the solver program. In Progress.
+
 ## Sprint 5 April 25, 2024
 **2 Points**
 
