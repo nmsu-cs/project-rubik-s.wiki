@@ -9,6 +9,14 @@ There is a menu at the top that has three functions:
 
 - Set Cube
 
+- Save Cube
+
+- Import Cube
+
+
+
+
+
 Set Cube will create a pop-up that allows the user to set the colors of each square on the cube. 
 
 <img width="483" alt="SetCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/163a0f7f-befd-4aec-bdda-728f893d0e84">
