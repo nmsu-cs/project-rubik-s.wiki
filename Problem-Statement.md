@@ -9,25 +9,26 @@ There is a menu at the top that has three functions:
 
 - Set Cube
 
+Set Cube will create a pop-up that allows the user to set the colors of each square on the cube. 
+
 <img width="483" alt="SetCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/163a0f7f-befd-4aec-bdda-728f893d0e84">
 
 - Save Cube
 
-<img width="301" alt="SaveCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/3701454d-d5c5-46e3-bc1b-13f5b9e9a445">
+Save cube will save the current configuration of the cube into a comma-separated-values (CSV) file. 
 
+<img width="301" alt="SaveCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/3701454d-d5c5-46e3-bc1b-13f5b9e9a445">
 
 - Import Cube
 
+Import cube will open a file dialog to the folder where the previously exported cubes are.
+ 
 <img width="636" alt="ImportCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/8f418e93-d919-454e-bce2-e4be27406a24">
 
-Set Cube will create a pop-up that allows the user to set the colors of each square on the cube. 
 
-Export cube will save the current configuration of the cube into a comma-separated-values (CSV) file. 
+Once the user is ready to solve the cube, they can click the solve button and be given the next step to solve the Rubik's cube. There is also an option to shuffle the cube, which will execute 20 pseudorandom movements on the cube. 
 
-Import cube will open a file dialog to the folder where the previously exported cubes are.
-
-
-Once the 
+<img width="477" alt="NextStep" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/eef3a3c8-ccfb-46ac-a5d1-4dd3c7d95c28">
 
 # End User Profile
 The software will be targeted towards multiple users sharing the same overall goal: to solve a Rubik's cube. 
