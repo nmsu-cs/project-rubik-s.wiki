@@ -3,10 +3,13 @@ The objective of this project was to develop a graphical-user-interface (GUI) th
 
 At the start, the user will be given an already solved cube. Since the GUI functions as an emulator, it allows the user to implement the regular movements of a Rubik's cube; each face is capable of turning clockwise or counterclockwise. 
 
+<img width="773" alt="CubeHome" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/98036729-ea1a-4369-bfa5-c581e01a9a0c">
 
 There is a menu at the top that has three functions:
 
 - Set Cube
+
+<img width="483" alt="SetCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/163a0f7f-befd-4aec-bdda-728f893d0e84">
 
 - Export Cube
 
@@ -18,6 +21,8 @@ Export cube will save the current configuration of the cube into a comma-separat
 
 Import cube will open a file dialog to the folder where the previously exported cubes are.
 
+
+Once the 
 
 # End User Profile
 The software will be targeted towards multiple users sharing the same overall goal: to solve a Rubik's cube. 
