@@ -11,9 +11,14 @@ There is a menu at the top that has three functions:
 
 <img width="483" alt="SetCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/163a0f7f-befd-4aec-bdda-728f893d0e84">
 
-- Export Cube
+- Save Cube
+
+<img width="301" alt="SaveCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/3701454d-d5c5-46e3-bc1b-13f5b9e9a445">
+
 
 - Import Cube
+
+<img width="636" alt="ImportCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/8f418e93-d919-454e-bce2-e4be27406a24">
 
 Set Cube will create a pop-up that allows the user to set the colors of each square on the cube. 
 
