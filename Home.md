@@ -8,7 +8,7 @@ Some of the features of this project include:
 * Importing previously saved cube configurations
 * Exporting current cube configurations
 
-<img width="741" alt="image" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/664b13f1-cdf8-4e61-85f4-ade96fa73e30">
+![](/Users/Alexamzi/Desktop/CubeHome)
 
 The method being used to solve the Rubik's cube is a Breadth-First Game tree with 6 legs per node.
 
