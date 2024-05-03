@@ -21,13 +21,9 @@ Set Cube will create a pop-up that allows the user to set the colors of each squ
 
 <img width="483" alt="SetCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/163a0f7f-befd-4aec-bdda-728f893d0e84">
 
-- Save Cube
-
 Save cube will save the current configuration of the cube into a comma-separated-values (CSV) file. 
 
 <img width="301" alt="SaveCube" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/3701454d-d5c5-46e3-bc1b-13f5b9e9a445">
-
-- Import Cube
 
 Import cube will open a file dialog to the folder where the previously exported cubes are.
  
@@ -45,11 +41,12 @@ However, recognizing that the goals between several users may differ slightly, t
 
 **End User 1 - The Average User**
 
-The program will have multiple algorithms for providing the next step to solving the Rubik's cube. The average person to utilize this app will be someone who simply aims to solve a Rubik's cube and will therefor choose the faster algorithm.
+The intent was for the program to have multiple algorithms for providing the next step to solving the Rubik's cube. The average person to utilize this app will be someone who simply aims to solve a Rubik's cube and will therefor choose the faster algorithm. However, due to time constraints on time, this feature was expunged from the assignment.
+
 
 **End User 2 - The Learning User**
 
-The first algorithm will be the known simple, recognizable, and memorizable, method of solving the Rubik's cube. this is mostly for users who want to easily memorize how to solve the cube.
+The first algorithm was intended be the known simple, recognizable, and memorizable, method of solving the Rubik's cube. This was mostly for users who want to easily memorize how to solve the cube. However, as previously stated, this feature was removed.
 
 **End User 3 - The Competitive User**
 
