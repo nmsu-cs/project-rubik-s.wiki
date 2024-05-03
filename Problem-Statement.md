@@ -1,14 +1,23 @@
 # Project Overview
-The primary goal is to create a software that will solve a 2x2x2 Rubik's cube for the user.
+The objective of this project was to develop a graphical-user-interface (GUI) that will guide the user through the steps to solve a Pocket Cube (referred to as "cube"), a 2x2x2 Rubik's cube. To user will have the option of inputting a cube through a second GUI and can then press the solve button for the next step in the solving process. 
 
-Planned features:
+At the start, the user will be given an already solved cube. Since the GUI functions as an emulator, it allows the user to implement the regular movements of a Rubik's cube; each face is capable of turning clockwise or counterclockwise. 
 
-- Ask the user to input the current arrangement / configuration of the cube.
 
-- Follow along with the user as they solve the cube.
+There is a menu at the top that has three functions:
 
-- Display the cube in a "3D" sense and allow the user to switch orientation. If you are familiar to 3D modeling software, you may recognize this button to switch orientation: 
- <img width="82" alt="Orientation" src="https://github.com/nmsu-cs/project-rubik-s/assets/123344120/f0456d7b-68ff-42ac-b47e-a0cb481e381a">
+- Set Cube
+
+- Export Cube
+
+- Import Cube
+
+Set Cube will create a pop-up that allows the user to set the colors of each square on the cube. 
+
+Export cube will save the current configuration of the cube into a comma-separated-values (CSV) file. 
+
+Import cube will open a file dialog to the folder where the previously exported cubes are.
+
 
 # End User Profile
 The software will be targeted towards multiple users sharing the same overall goal: to solve a Rubik's cube. 
